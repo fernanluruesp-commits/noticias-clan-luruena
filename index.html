@@ -409,21 +409,125 @@
     text-transform: uppercase;
 }  
     </style> 
-        <script type="application/ld+json">
+           <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SportsOrganization",
-      "name": "Escuela de Artes Marciales Clan Lurueña",
-      "sport": "Artes Marciales",
-      "member": [
-        { "@type": "Person", "name": "Fernando Lurueña" },
-        { "@type": "Person", "name": "Eduardo Lurueña" },
-        { "@type": "Person", "name": "César Lurueña" },
-        { "@type": "Person", "name": "Víctor Lurueña" },
-        { "@type": "Person", "name": "Yoel Lurueña" }
+      "@graph": [
+        {
+          "@type": "SportsOrganization",
+          "name": "Escuela de Artes Marciales Clan Lurueña",
+          "alternateName": "Clan Lurueña Talavera de la Reina",
+          "url": "https://clan-luruena-martial-arts-news.netlify.app//",
+          "location": {
+            "@type": "Place",
+            "name": "Talavera de la Reina, Toledo, España"
+          },
+          "member": [
+            { "@type": "Person", "name": "Fernando Lurueña", "sameAs": "https://github.io" },
+            { "@type": "Person", "name": "Eduardo Lurueña" },
+            { "@type": "Person", "name": "César Lurueña" },
+            { "@type": "Person", "name": "Yoel Lurueña" },
+            { "@type": "Person", "name": "Víctor Lurueña" }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "Noticias Oficiales y Campeonatos del Clan Lurueña",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "VÍCTOR LURUEÑA ACTUAL CAMPEÓN NACIONAL DE KICK BOXING LIGHT",
+                "datePublished": "2026-09-09",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2026victorluruena-castelldefellsA.png",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "FERNANDO LURUEÑA CAMPEÓN EN OPEN MUNDIAL DE KUNG FU EN USA",
+                "datePublished": "2024-10-05",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2024fernandoluruena-bostonA.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "FERNANDO LURUEÑA INVITADO PARA SER PREMIADO PARA EL HALL OF FAME POR LAS AUTORIDADES DE ARTES MARCIALES DE LA INDIA",
+                "datePublished": "2023-10-10",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2023fernandoluruena-india.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "FERNANDO LURUEÑA Y CÉSAR LURUEÑA CAMPEONES EN EL CAMPEONATO DE EUROPA DE KUNG FU",
+                "datePublished": "2023-09-09",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2023fernandocesarluruena-bulgariaA.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "CÉSAR LURUEÑA Y YOEL LURUEÑA CAMPEONES DE EUROPA DE KUNG FU EN COMBATE SANDA",
+                "datePublished": "2022-10-10",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2023cesaryoelluruena-atenasA.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "CAMPEONES EN EL MUNDIAL DE ARTES MARCIALES EN LONDRES - CÉSAR, YOEL Y EDUARDO LURUEÑA",
+                "datePublished": "2022-10-10",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2022cesaryoelluruena-london.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "YOEL LURUEÑA, CÉSAR LURUEÑA Y SERGIO GARCÍA LURUEÑA CAMPEONES DE ESPAÑA EN EL NACIONAL DE KUNG FU",
+                "datePublished": "2022-03-09",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2022yoelcesarluruena-algemesiA.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "NewsArticle",
+                "headline": "YOEL LURUEÑA OBTIENE LA VICTORIA EN OTRO OPEN NACIONAL DE KICK BOXING",
+                "datePublished": "2021-04-15",
+                "image": "https://clan-luruena-martial-arts-news.netlify.app//2022yoelluruena-talavera.jpg",
+                "author": { "@type": "Organization", "name": "Escuela de Artes Marciales Clan Lurueña" }
+              }
+            }
+          ]
+        }
       ]
     }
     </script>
+
 </head>
 <body>
 
