@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://fernanluruesp-commits.github.io/noticias-clan-luruena/sitemap.xml
+
+Sitemap: https://clan-luruena-martial-arts-news.netlify.app/sitemap.xml
